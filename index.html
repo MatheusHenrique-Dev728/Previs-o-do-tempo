@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles/style.css">
+    <title>Clima</title>
+</head>
+<body>
+    <div id="container">
+        <form action="" id="search">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="search" name="city-name" id="city_name" placeholder="Buscar cidade">
+            <button type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+
+        <div id="wheater">
+            <h1 id="title">Carolina do Norte</h1>
+
+            <div id="infos">
+                <div id="temp">
+                    <img id="temp_img" src="" alt="">
+
+                    <div>
+                        <p id="temp_value">32°C</p>
+                        <p id="temp_description">Ensolarado</p>
+                    </div>
+                </div> 
+
+                <div id="other_infos">
+                    <div class="info">
+                        <i id="temp_max_icon" class="fa-solid fa-temperature-high"></i>
+                        <div>
+                            <h2>Temp. max</h2>
+                            <p id="temp_max">
+                                32°C
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i id="temp_min_icon" class="fa-solid fa-temperature-low"></i>
+                        <div>
+                            <h2>Temp. min</h2>
+                            <p id="temp_min">
+                                12°C
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i id="umidity_icon" class="fa-solid fa-droplet"></i>
+                        <div>
+                            <h2>Umidade</h2>
+                            <p id="umidity">
+                                50%
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info">
+                        <i id="wind_icon" class="fa-solid fa-wind"></i>
+                        <div>
+                            <h2>Ventos</h2>
+                            <p id="wind">
+                                25Km/h
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="alert">
+
+        </div>
+    </div>
+
+    <script src="script/script.js"></script>
+</body>
+</html>

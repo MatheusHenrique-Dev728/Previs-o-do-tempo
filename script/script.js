@@ -48,7 +48,7 @@ function showInfo(json) {
     document.querySelector('#temp_img').setAttribute('src', `https://openweathermap.org/img/wn/${json.icon}@2x.png`);
     document.querySelector('#temp_max').innerHTML = `${json.tempMx.toFixed(0)} °C`;
     document.querySelector('#temp_min').innerHTML = `${json.tempMn.toFixed(0)} °C`;
-    document.querySelector('#wind').innerHTML = `${json.wind.toFixed(0)} km/h`;
+    document.querySelector('#wind').innerHTML = `${(json.wind*3.60).toFixed(0)} km/h`;
     document.querySelector('#umidity').innerHTML = `${json.umidity} %`;
 }
 
